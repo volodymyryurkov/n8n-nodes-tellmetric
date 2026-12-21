@@ -1,0 +1,14 @@
+{
+	"node": "n8n-nodes-tellmetric.tellmetric",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["Marketing & Content", "Analytics"],
+	"resources": {
+		"credentialDocumentation": [
+			{ "url": "https://github.com/volodymyryurkov/n8n-nodes-tellmetric?tab=readme-ov-file#credentials" }
+		],
+		"primaryDocumentation": [
+			{ "url": "https://github.com/volodymyryurkov/n8n-nodes-tellmetric?tab=readme-ov-file" }
+		]
+	}
+}
