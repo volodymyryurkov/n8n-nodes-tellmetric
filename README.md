@@ -24,12 +24,12 @@ The response contains `event_id`, `accepted` and `matched_click` (whether an ad 
 ## Credentials
 
 1. Sign in to Tellmetric and open **Settings → Developers**.
-2. Choose **Create a new secret key** and copy it (it starts with `tm_` and is shown once).
+2. Use your existing secret key, or create a new one and copy it (it starts with `tm_` and is shown once). A new key replaces the current one: the old key keeps working for 7 days, so update your other integrations in that time.
 3. In n8n, create a **Tellmetric API** credential and paste the key. The credential test checks the key against `GET /track/key` without recording anything.
 
 ## Usage
 
-A typical workflow: your casino, shop or CRM calls an n8n webhook on a first deposit, and this node sends `Deposit` with the person's Telegram user ID and the amount. Tellmetric matches it to the ad click and reports it to the platform that ran the ad.
+A typical workflow: your platform, shop or CRM calls an n8n webhook on a first deposit, and this node sends `Deposit` with the person's Telegram user ID and the amount. Tellmetric matches it to the ad click and reports it to the platform that ran the ad.
 
 ## Resources
 

@@ -23,7 +23,7 @@ export class TellmetricApi implements ICredentialType {
 			required: true,
 			default: '',
 			description:
-				'The workspace secret key from Tellmetric → Connections → "Create a new secret key". It starts with tm_.',
+				'The workspace secret key from Tellmetric → Settings → Developers. It starts with tm_.',
 		},
 		{
 			displayName: 'Base URL',
